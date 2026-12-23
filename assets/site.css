@@ -1,0 +1,12 @@
+:root{--paper:#f7f1de;--band:#e2ebd2;--cell:#fffdf4;--ink:#1d3328;--dim:#55645a;--green:#1d5233;--red:#ae2b1e;--rule:#a9bd9b}
+@media (prefers-color-scheme:dark){:root{--paper:#17201b;--band:#223029;--cell:#101713;--ink:#eef0df;--dim:#a8b5a6;--green:#8fcfa0;--red:#ff8a78;--rule:#47604f}}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 -apple-system,"Helvetica Neue",Arial,sans-serif}
+main,header,footer{max-width:860px;margin:0 auto;padding:0 22px 0 64px}body{background-image:linear-gradient(90deg,transparent 0 39px,#d9988d 39px 40px,transparent 40px)}
+header{display:flex;align-items:center;gap:12px;padding-top:22px;padding-bottom:22px}header img{width:44px;height:44px;border-radius:10px}
+h1,h2,header b,th{font-family:"American Typewriter","Courier Prime",Courier,monospace}header a{color:var(--ink);text-decoration:none;display:flex;gap:12px;align-items:center}
+h1{font-size:clamp(30px,6vw,50px);line-height:1.1;margin:18px 0 14px;letter-spacing:-.5px;text-wrap:balance}h2{font-size:22px;margin:34px 0 8px}
+a{color:var(--green)}.lead{font-size:20px;max-width:34em}
+table{border-collapse:collapse;width:100%;margin:28px 0;background:var(--cell)}td,th{border:1px solid var(--rule);padding:9px 6px;text-align:center;font-variant-numeric:tabular-nums}td{font-family:ui-monospace,Menlo,monospace}td:first-child,th:first-child{text-align:left;padding-left:12px}tr.b td{background:var(--band)}
+.stamp{display:inline-block;border:2px solid var(--green);color:var(--green);border-radius:4px;padding:1px 7px;font:700 13px "American Typewriter",Courier,monospace;transform:rotate(3deg);white-space:nowrap}.stamp.r{border-color:var(--red);color:var(--red);transform:rotate(-4deg)}
+.scroll{overflow-x:auto}footer{padding-top:34px;padding-bottom:44px;color:var(--dim);font-size:15px}footer a{margin-right:16px}small{color:var(--dim);display:block;margin-top:26px}
+@media(max-width:560px){main,header,footer{padding-left:34px;padding-right:16px}body{background-image:linear-gradient(90deg,transparent 0 19px,#d9988d 19px 20px,transparent 20px)}}
